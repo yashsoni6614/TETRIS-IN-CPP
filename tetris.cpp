@@ -224,6 +224,8 @@ void printGrid(int &userRows, int &userColumns)
     mvprintw(12, 35, "         %d",score);
     mvprintw(13, 35, "--------------------");
     mvprintw(14, 35, "Made by ruru :3");
+    mvprintw(15, 35, "Press 'q' to Quit.");
+
 refresh();
 }
 
