@@ -49,7 +49,7 @@ sudo dnf install gcc-c++ ncurses-devel
 
 ```bash
 git clone https://github.com/yashsoni6614/TETRIS-IN-CPP.git
-cd tetris-cpp
+cd TETRIS-IN-CPP
 ```
 
 
