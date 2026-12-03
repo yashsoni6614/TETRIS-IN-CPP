@@ -56,7 +56,7 @@ cd TETRIS-IN-CPP
 ### Compile
 
 ```bash
-g++ main.cpp -o tetris -lncurses
+g++ tetris.cpp -o tetris -lncurses
 ```
 
 ### Run
