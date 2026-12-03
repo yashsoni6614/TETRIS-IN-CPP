@@ -48,9 +48,10 @@ sudo dnf install gcc-c++ ncurses-devel
 ### Clone the repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/tetris-cpp.git
+git clone https://github.com/yashsoni6614/TETRIS-IN-CPP.git
 cd tetris-cpp
 ```
+
 
 ### Compile
 
